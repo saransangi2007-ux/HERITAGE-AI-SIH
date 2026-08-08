@@ -1,0 +1,156 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", "Georgia", serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  /* Dark earthy backgrounds (deep brown/navy) */
+  --color-ink-950: #110d09;
+  --color-ink-900: #1a1410;
+  --color-ink-850: #201813;
+  --color-ink-800: #281f17;
+  --color-ink-700: #362a1d;
+  --color-ink-600: #4a3a28;
+
+  /* Sand tones — off-white surfaces */
+  --color-sand-50: #faf6ec;
+  --color-sand-100: #f4ecdc;
+  --color-sand-200: #eadfc6;
+  --color-sand-300: #ddcca8;
+  --color-sand-400: #cbb38a;
+  --color-sand-500: #b99f6f;
+
+  /* Stone */
+  --color-stone-300: #cfc7ba;
+  --color-stone-400: #a99f8f;
+  --color-stone-500: #857b6a;
+  --color-stone-600: #665e50;
+  --color-stone-700: #4e473c;
+
+  /* Terracotta accent */
+  --color-terra-300: #e0a184;
+  --color-terra-400: #cd6f45;
+  --color-terra-500: #b84e27;
+  --color-terra-600: #9c3e1f;
+  --color-terra-700: #7d3118;
+
+  /* Gold accent */
+  --color-gold-200: #f0ddb0;
+  --color-gold-300: #e4c77f;
+  --color-gold-400: #d2ac53;
+  --color-gold-500: #bd9337;
+  --color-gold-600: #a17a2b;
+
+  /* Verified / Inferred / Speculative */
+  --color-verified: #2f9e62;
+  --color-inferred: #c98a2b;
+  --color-speculative: #c0563c;
+
+  --animate-float: float 7s ease-in-out infinite;
+  --animate-float-slow: float 11s ease-in-out infinite;
+  --animate-spin-slow: spin 22s linear infinite;
+  --animate-pulse-soft: pulse-soft 3.2s ease-in-out infinite;
+  --animate-shimmer: shimmer 2.6s linear infinite;
+  --animate-rise: rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-dash: dash 3s ease-out infinite;
+
+  @keyframes float {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-14px);
+    }
+  }
+  @keyframes pulse-soft {
+    0%,
+    100% {
+      opacity: 0.55;
+    }
+    50% {
+      opacity: 1;
+    }
+  }
+  @keyframes shimmer {
+    0% {
+      background-position: -400px 0;
+    }
+    100% {
+      background-position: 400px 0;
+    }
+  }
+  @keyframes rise {
+    0% {
+      opacity: 0;
+      transform: translateY(26px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  @keyframes dash {
+    0% {
+      stroke-dashoffset: 1200;
+    }
+    100% {
+      stroke-dashoffset: 0;
+    }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-ink-950 text-sand-100 font-sans antialiased;
+}
+
+::selection {
+  background: rgba(189, 147, 55, 0.35);
+  color: #faf6ec;
+}
+
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+*::-webkit-scrollbar-track {
+  background: #1a1410;
+}
+*::-webkit-scrollbar-thumb {
+  background: #4a3a28;
+  border-radius: 999px;
+  border: 2px solid #1a1410;
+}
+*::-webkit-scrollbar-thumb:hover {
+  background: #665e50;
+}
+
+@utility glass {
+  background: rgba(250, 246, 236, 0.06);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(250, 246, 236, 0.12);
+}
+
+@utility text-gold-gradient {
+  background: linear-gradient(110deg, #f0ddb0 0%, #d2ac53 38%, #bd9337 62%, #f0ddb0 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@utility hero-panel {
+  background:
+    radial-gradient(1200px 600px at 70% -10%, rgba(189, 147, 55, 0.16), transparent 60%),
+    radial-gradient(900px 500px at 10% 110%, rgba(184, 78, 39, 0.12), transparent 55%),
+    #1a1410;
+}
+
+@utility skeleton-line {
+  background: linear-gradient(90deg, #2a2118 25%, #3a2e20 37%, #2a2118 63%);
+  background-size: 400px 100%;
+  animation: shimmer 1.4s linear infinite;
+}

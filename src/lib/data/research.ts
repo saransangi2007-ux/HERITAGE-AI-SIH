@@ -1,0 +1,142 @@
+import type { ResearchDoc } from "../types";
+
+export const RESEARCH_DOCS: ResearchDoc[] = [
+  {
+    id: "doc-mitra",
+    title: "Konarak — The Heritage of India Series",
+    category: "Research monograph",
+    source: "Archaeological Survey of India",
+    author: "Debala Mitra",
+    date: "1968 (rev. 1976, 1996)",
+    description:
+      "The definitive ASI monograph on Konark — archaeology, sculpture, epigraphy, architecture and conservation history. Core reference for the reconstruction dataset.",
+    url: "https://asi.nic.in",
+    license: "Published by ASI (GoI)",
+    reliability: 5,
+  },
+  {
+    id: "doc-beglar",
+    title: "Report of a Tour through the Bengal Provinces",
+    category: "Archaeological record",
+    source: "Archaeological Survey of India",
+    author: "Joseph David Beglar",
+    date: "1871–1878",
+    description:
+      "First systematic survey including measured plans, site descriptions and early photographs of Konark's ruins.",
+    url: "https://archive.org",
+    license: "Public domain",
+    reliability: 5,
+  },
+  {
+    id: "doc-fergusson",
+    title: "History of Indian and Eastern Architecture",
+    category: "Architectural documentation",
+    source: "Published monograph",
+    author: "James Fergusson",
+    date: "1876",
+    description:
+      "Scholarly description and measured account of Konark, with estimates of the original tower height and comparisons to Orissan temples.",
+    url: "https://archive.org",
+    license: "Public domain",
+    reliability: 4,
+  },
+  {
+    id: "doc-rmitra",
+    title: "The Antiquities of Orissa",
+    category: "Archaeological record",
+    source: "Published monograph",
+    author: "Rajendralal Mitra",
+    date: "1875–1880",
+    description:
+      "Early comprehensive study of Odisha's antiquities including plans and descriptions of the Sun Temple.",
+    url: "https://archive.org",
+    license: "Public domain",
+    reliability: 4,
+  },
+  {
+    id: "doc-huntington",
+    title: "The Jaganmohana of the Sun Temple at Konarak",
+    category: "Research paper",
+    source: "Artibus Asiae, Vol. 34",
+    author: "E. W. Huntington",
+    date: "1972",
+    description:
+      "Specialist art-historical study of the surviving assembly hall and its roof structure.",
+    license: "Journal article (used for reference)",
+    reliability: 4,
+  },
+  {
+    id: "doc-unesco",
+    title: "UNESCO World Heritage Nomination — Sun Temple, Konarak",
+    category: "Heritage report",
+    source: "UNESCO World Heritage Centre",
+    author: "UNESCO / Government of India",
+    date: "1984 (inscription)",
+    description:
+      "Nomination dossier and periodic reporting describing the site's outstanding universal value, condition and management.",
+    url: "https://whc.unesco.org/en/list/246/",
+    license: "Open (UNESCO)",
+    reliability: 5,
+  },
+  {
+    id: "doc-sw1890",
+    title: "South-west View of Konark (photograph)",
+    category: "Historical photograph",
+    source: "Wikimedia Commons — early survey photograph",
+    author: "Anonymous survey photographer",
+    date: "c. 1890",
+    description:
+      "Pre-conservation photographic record of the ruins from the south-west; used as visual evidence for the reconstruction.",
+    url: "https://commons.wikimedia.org/wiki/File:SW_View_Konark_1890.jpg",
+    license: "Public domain",
+    reliability: 4,
+  },
+  {
+    id: "doc-iar",
+    title: "Indian Archaeology — A Review (excavation notices)",
+    category: "Excavation finding",
+    source: "Archaeological Survey of India",
+    author: "ASI",
+    date: "1950s–1960s",
+    description:
+      "Annual notices recording excavations at Konark that revealed the bhoga-mandapa plinth and fallen sculpture fragments.",
+    url: "https://asi.nic.in",
+    license: "Published by ASI (GoI)",
+    reliability: 5,
+  },
+  {
+    id: "doc-panigrahi",
+    title: "Archaeological Remains at Bhubaneswar",
+    category: "Architectural documentation",
+    source: "Orient Longman",
+    author: "K. C. Panigrahi",
+    date: "1961",
+    description:
+      "Detailed study of Kalinga temple architecture in the Bhubaneswar complex, providing comparative material for Konark's lost tower.",
+    license: "Book (used for comparative reference)",
+    reliability: 4,
+  },
+  {
+    id: "doc-asi-cons",
+    title: "ASI Conservation Reports, Konark",
+    category: "Heritage report",
+    source: "Archaeological Survey of India",
+    author: "ASI",
+    date: "1901–present",
+    description:
+      "Conservation, consolidation and the 2012 sanctum sand-filling programme, documenting the monument's current condition.",
+    url: "https://asi.nic.in",
+    license: "Published by ASI (GoI)",
+    reliability: 5,
+  },
+];
+
+export const RESEARCH_CATEGORIES = [
+  "Research monograph",
+  "Archaeological record",
+  "Architectural documentation",
+  "Research paper",
+  "Heritage report",
+  "Historical photograph",
+  "Excavation finding",
+];
